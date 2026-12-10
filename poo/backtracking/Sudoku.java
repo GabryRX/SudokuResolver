@@ -151,8 +151,8 @@ public class Sudoku extends Backtracking<Indici,Integer> {
 	}
 	@Override
 	protected Collection<Integer> scelte(Indici p) {
-		if (p.getI()>8 && p.getJ()>8) return null;
 		ArrayList<Integer> ret=new ArrayList<>();
+		if (p.getI()>8 && p.getJ()>8) return ret; //return null;
 		for(int i=1;i<10;i++)
 			ret.add(i);
 		return ret;
